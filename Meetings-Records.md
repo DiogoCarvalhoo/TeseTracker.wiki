@@ -90,13 +90,13 @@ This page contains a record of each meeting where it summarizes the main topics 
   * Continue state-of-art review
   * Continue with Kubernetes learning
 
-## Meeting 26/10
+## Meeting 09/11
 
 **Meeting ID:** 4;
 
 **Participants:** Diogo Carvalho, Nuno Sá Couto, João Leal;
 
-**Date:** 26-10-2022;
+**Date:** 09-11-2022;
 
 **Duration:** 35 minutes;
 
