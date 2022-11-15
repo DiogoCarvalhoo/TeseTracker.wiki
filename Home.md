@@ -20,7 +20,7 @@ It is an area <span dir="">more personal to the student held for university asse
 
 <br></br>
 
-## Week Summaries:
+## Week 26/09 - 02/10:
 
 **Week ID:** 1;
 
@@ -34,7 +34,7 @@ It is an area <span dir="">more personal to the student held for university asse
 * First meeting with advisors at 28-09-2022;
 * Started course at Udemy web platform named "\[NEW\] Ultimate AWS Certified Cloud Practitioner - 2022" with the goal of achieving "AWS Certified Cloud Practitioner" certification.
 
-<br></br>
+## Week 03/10 - 09/10:
 
 **Week ID:** 2;
 
@@ -47,7 +47,7 @@ It is an area <span dir="">more personal to the student held for university asse
 * Finished "\[NEW\] Ultimate AWS Certified Cloud Practitioner - 2022" course initiated week before.
 * Performed "AWS Certified Cloud Practitioner" Practise Exams
 
-<br></br>
+## Week 10/10 - 16/10:
 
 **Week ID:** 3;
 
@@ -65,7 +65,7 @@ It is an area <span dir="">more personal to the student held for university asse
 * Meeting with my advisors.
 * Obtained the "AWS Certified Cloud Practitioner" certification.
 
-<br></br>
+## Week 17/10 - 23/10:
 
 **Week ID:** 4;
 
@@ -79,7 +79,7 @@ It is an area <span dir="">more personal to the student held for university asse
 * Initial research to expand the initial keywords set.
 * Concluded the course "Getting Started with Kubernetes LiveLessons, 2nd Edition" on O'Reilly to review the basics of Kubernetes.
 
-<br></br>
+## Week 24/10 - 30/10:
 
 **Week ID:** 5;
 
@@ -91,7 +91,7 @@ It is an area <span dir="">more personal to the student held for university asse
 
 * Due to projects in the remaining subjects, no worth mentioned work was performed on the Thesis.
 
-<br></br>
+## Week 31/10 - 06/11:
 
 **Week ID:** 6;
 
@@ -105,3 +105,18 @@ It is an area <span dir="">more personal to the student held for university asse
 * Based on the task mentioned before, started to develop a Terraform script that allow basic network and security configuration on AWS platform. Developed two modules based on pré-existing ones (one to create VPCs and another to create security groups).
 * Estabelishment of the core ideas related to the application architecture.
 * Designed the system architecture diagram.
+
+## Week 07/11 - 13/11:
+
+**Week ID:** 7;
+
+**Start Date:** 07-11-2022
+
+**End Date:** 13-11-2022
+
+**Summary:**
+
+* Revisão do Paper "Adaptation of the TOSCA standard model for the Kubernetes container environment" sobre utilização do standard TOSCA com a tecnologia de orquestração Kubernetes.
+* Revisão do Paper "Translating TOSCA Model to Kubernetes Objects" sobre utilização do standard TOSCA com a tecnologia de orquestração Kubernetes.
+* Terceira Reunião com os Orientadores no dia 09/11
+* Started preparing a TOSCA standard review document for my advisors
