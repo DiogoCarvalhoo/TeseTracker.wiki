@@ -77,7 +77,7 @@ It is an area <span dir="">more personal to the student held for university asse
 
 * Started to define keywords and online repositories to search for articles.
 * Initial research to expand the initial keywords set.
-* Concluded the course "Getting Started with Kubernetes LiveLessons, 2nd Edition" on O'Reilly to review the basics of Kubernetes.
+* Concluded the course "Getting Started with Kubernetes LiveLessons, 2nd Edition" by Sander van Vugt on O'Reilly to review the basics of Kubernetes (first course of a 4 course playlist provided by my advisors).
 * Review of ["Cloud apps to-go: Cloud portability with TOSCA and MiCADO"](https://onlinelibrary.wiley.com/doi/epdf/10.1002/cpe.6093) Paper regarding portability in the cloud and TOSCA standard and its usaged in MiCADO framework.
 * Review of ["Multi-faceted cloud portability with a TOSCA-based orchestrator"](https://ieeexplore.ieee.org/document/9454890) Paper regarding TOSCA standard and TORCH orchestrator that is based on TOSCA standard.
 
@@ -122,3 +122,32 @@ It is an area <span dir="">more personal to the student held for university asse
 * Read ["Translating TOSCA Model to Kubernetes Objects"](https://ieeexplore.ieee.org/document/9454890) Paper about the usaged of TOSCA standard with Kubernetes.
 * Third meeting with my advisors at 09/11.
 * Started preparing a TOSCA standard review document for my advisors.
+
+
+## Week 14/11 - 20/11
+
+**Week ID:** 8;
+
+**Start Date:** 14-11-2022
+
+**End Date:** 20-11-2022
+
+**Summary:**
+
+* Concluded the preparation of OASIS TOSCA standard review document for advisors.
+* Watched the course "Hands-on Kubernetes" by Sander van Vugt on O'Reilly (second course of a 4 course playlist provided by my advisors).
+
+## Week 21/11 - 27/11
+
+**Week ID:** 9;
+
+**Start Date:** 21-11-2022
+
+**End Date:** 27-11-2022
+
+**Summary:**
+
+* Imported all my previous literature review work to Mendeley Reference Manager. 
+* Read ["Addressing Semantics Standards for Cloud Portability and Interoperability in Multi Cloud Environment"](https://www.mdpi.com/2073-8994/13/2/317/htm) Paper that contains a literature review on the efforts performed to standardize semantics involved in cloud portability.
+* Read ["CAMP: A standard for managing applications on a PaaS cloud"](https://www.researchgate.net/publication/301466243_CAMP_a_standard_for_managing_applications_on_a_PaaS_cloud) Paper that contains an introducting to what OASIS CAMP standard is and how enhances portability.
+* Read ["Declarative policy support for cloud application orchestration"](https://ieeexplore.ieee.org/document/7890066) Paper to better understand what is the use for OASIS CAMP standard and check extension of this standard that is "capable of describing, deploying and managing applications and components across heterogeneous clouds".
