@@ -62,7 +62,7 @@ It is an area <span dir="">more personal to the student held for university asse
 * Created Weekly Summary template to keep track about my weekly progress.
 * Performed "Free AWS Certified Cloud Practitioner Practice Exam" at Digital Cloud online platform, among other exams.
 * Watched "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]" by TechWorld with Nana on youtube.
-* Meeting with my advisors.
+* Meeting with my advisors at 14-10-2022.
 * Obtained the "AWS Certified Cloud Practitioner" certification.
 
 ## Week 17/10 - 23/10
@@ -91,6 +91,7 @@ It is an area <span dir="">more personal to the student held for university asse
 
 **Summary:**
 
+* Meeting with my advisors at 26-10-2022.
 * Due to projects in the remaining subjects, no worth mentioned work was performed on the Thesis.
 
 ## Week 31/10 - 06/11
@@ -120,7 +121,7 @@ It is an area <span dir="">more personal to the student held for university asse
 
 * Read ["Adaptation of the TOSCA standard model for the Kubernetes container environment"](https://ieeexplore.ieee.org/document/9356983) Paper about the usaged of TOSCA standard with Kubernetes.
 * Read ["Translating TOSCA Model to Kubernetes Objects"](https://ieeexplore.ieee.org/document/9454890) Paper about the usaged of TOSCA standard with Kubernetes.
-* Third meeting with my advisors at 09/11.
+* Meeting with my advisors at 09-11-2022.
 * Started preparing a TOSCA standard review document for my advisors.
 
 
@@ -151,3 +152,4 @@ It is an area <span dir="">more personal to the student held for university asse
 * Read ["Addressing Semantics Standards for Cloud Portability and Interoperability in Multi Cloud Environment"](https://www.mdpi.com/2073-8994/13/2/317/htm) Paper that contains a literature review on the efforts performed to standardize semantics involved in cloud portability.
 * Read ["CAMP: A standard for managing applications on a PaaS cloud"](https://www.researchgate.net/publication/301466243_CAMP_a_standard_for_managing_applications_on_a_PaaS_cloud) Paper that contains an introducting to what OASIS CAMP standard is and how enhances portability.
 * Read ["Declarative policy support for cloud application orchestration"](https://ieeexplore.ieee.org/document/7890066) Paper to better understand what is the use for OASIS CAMP standard and check extension of this standard that is "capable of describing, deploying and managing applications and components across heterogeneous clouds".
+* Meeting with my advisors at 23-11-2022.
