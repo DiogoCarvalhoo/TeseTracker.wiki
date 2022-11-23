@@ -109,3 +109,23 @@ This page contains a record of each meeting where it summarizes the main topics 
 * Discussion regarding Terraform technology, its capabilities and explanation of both developed modules.
 * Point of situation regarding state-of-art review. Dicussing about OASIS TOSCA standard (What it is and possible adoption in our project).
 * Definition of the work to do in next 2 weeks: Continue with literature review more focused on OASIS TOSCA standard in order to understand if it can be integrated in our thesis. System architecture adaptation if necessary, according to the decision taken regarding the standard.
+
+
+## Meeting 23/11
+
+**Meeting ID:** 5;
+
+**Participants:** Diogo Carvalho, Nuno Sá Couto, João Leal;
+
+**Date:** 23-11-2022;
+
+**Duration:** 30 minutes;
+
+**Local:** Microsoft Teams Platform;
+
+**Summary:**
+
+* Review of the last two weeks;
+* Discussion related to how our application will be used by clients in a minimalist use case scenario to better understand what we are building.
+* Identification of where would OASIS TOSCA be integrated in our system and what benefits could be get with its integration.
+* Definition of the work to do in next 2 weeks: Focus on creating a proof-of-concept to port a simple webserver-only application deployed on Kubernetes cluster to a different cloud provider. Continue with literature review focused on OASIS TOSCA and other standards such as OASIS CAMP and OCCI.
