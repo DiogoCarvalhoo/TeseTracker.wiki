@@ -153,3 +153,19 @@ It is an area <span dir="">more personal to the student held for university asse
 * Read ["CAMP: A standard for managing applications on a PaaS cloud"](https://www.researchgate.net/publication/301466243_CAMP_a_standard_for_managing_applications_on_a_PaaS_cloud) Paper that contains an introducting to what OASIS CAMP standard is and how enhances portability.
 * Read ["Declarative policy support for cloud application orchestration"](https://ieeexplore.ieee.org/document/7890066) Paper to better understand what is the use for OASIS CAMP standard and check extension of this standard that is "capable of describing, deploying and managing applications and components across heterogeneous clouds".
 * Meeting with my advisors at 23-11-2022.
+
+## Week 28/11 - 04/12
+
+**Week ID:** 10;
+
+**Start Date:** 28-11-2022
+
+**End Date:** 04-12-2022
+
+**Summary:**
+
+* Started working on the proof-of-concept work that was defined with my advisors in the previous meeting.
+* Create a simple React app to use as an example.
+* Created docker image for the app and nginx server.
+* Implemented 2 terraform modules to create EKS Cluster and ECR Registry in AWS, based on existing modules.
+* Created Terraform script to execute the full app deployment pipeline in AWS. Includes the infrastructure creation (registry, vpc, subnets, route tables, remaining network items, eks cluster, cluster node group, etc), docker image build and push to registry and deploy of the app in the eks cluster using Deployment and Service yamls created before.
