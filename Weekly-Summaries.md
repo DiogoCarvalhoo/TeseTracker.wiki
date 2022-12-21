@@ -169,3 +169,46 @@ It is an area <span dir="">more personal to the student held for university asse
 * Created docker image for the app and nginx server.
 * Implemented 2 terraform modules to create EKS Cluster and ECR Registry in AWS, based on existing modules.
 * Created Terraform script to execute the full app deployment pipeline in AWS. Includes the infrastructure creation (registry, vpc, subnets, route tables, remaining network items, eks cluster, cluster node group, etc), docker image build and push to registry and deploy of the app in the eks cluster using Deployment and Service yamls created before.
+
+## Week 05/12 - 11/12
+
+**Week ID:** 11;
+
+**Start Date:** 05-12-2022
+
+**End Date:** 11-12-2022
+
+**Summary:**
+
+* Read ["TOSCA Light: Bridging the Gap Between the TOSCA Specification and Production-Ready Deployment Technologies"](https://www.researchgate.net/publication/341669410_TOSCA_Light_Bridging_the_Gap_between_the_TOSCA_Specification_and_Production-ready_Deployment_Technologies) Paper that tries to close the gap between standards (like OASIS TOSCA) and the main technologies used inside an industrial environment.
+
+
+## Week 12/12 - 18/12
+
+**Week ID:** 12;
+
+**Start Date:** 12-12-2022
+
+**End Date:** 18-12-2022
+
+**Summary:**
+
+* Started to develop a Ruby on Rails API-only server for the backend.
+* Created a module to read the data of the initial input regarding the initial provider.
+* Meeting with my advisors at 14-12-2022.
+* Started to develop Classes to represent each network related resource in AWS and GCP.
+* Started to work on the logic to convert network resources from AWS to GCP. Resources such as VPC's, Subnets, NATs, Route Tables, EIPs, etc.
+
+
+## Week 19/12 - 25/12
+
+**Week ID:** 13;
+
+**Start Date:** 19-12-2022
+
+**End Date:** 25-12-2022
+
+**Summary:**
+
+* Started to write pré-dissertation.
+* Meeting with my advisors at 21-12-2022.
