@@ -129,3 +129,41 @@ This page contains a record of each meeting where it summarizes the main topics 
 * Discussion related to how our application will be used by clients in a minimalist use case scenario to better understand what we are building.
 * Identification of where would OASIS TOSCA be integrated in our system and what benefits could be get with its integration.
 * Definition of the work to do in next 2 weeks: Focus on creating a proof-of-concept to port a simple webserver-only application deployed on Kubernetes cluster to a different cloud provider. Continue with literature review focused on OASIS TOSCA and other standards such as OASIS CAMP and OCCI.
+
+## Meeting 14/12
+
+**Meeting ID:** 6;
+
+**Participants:** Diogo Carvalho, João Leal, José Luis Oliveira.
+
+**Date:** 14-12-2022;
+
+**Duration:** 45 minutes;
+
+**Local:** Microsoft Teams Platform;
+
+**Summary:**
+
+* Review of the work performed on the last 3 weeks;
+* Discussion about the best approach to follow to read input data files from the client: Solution found was to replicate each input file in a unique directory inside server and run terraform init and plan to generate a JSON file with the information.
+* Discussion about the best approach to follow to interpret the resources from the original terraform: Solution found was to use an object oriented approach and create classes to represent each type of resources in each provider.
+* Definition of the work to be done in the following week: Keep working on proof-of-concept to understand what can and cannot be done regarding resources conversion.
+
+## Meeting 21/12
+
+**Meeting ID:** 7;
+
+**Participants:** Diogo Carvalho, Nuno Sá Couto.
+
+**Date:** 21-12-2022;
+
+**Duration:** 35 minutes;
+
+**Local:** Microsoft Teams Platform;
+
+**Summary:**
+
+* Review of the work performed on the last week;
+* Notify my advisors that it was necessary to change the way the initial client's data was being read: The previous solution (terraform init + terraform plan -> read json plan) had lack of information regarding resources relations. New approach is to ask client only for terraform state file and convert this file to JSON format. This way I obtained gains in terms of performance as well.
+* Identification of main topics to be addressed in pré-dissertation.
+* Definition of the work to be performed on the following 2 weeks: Moving forward with pré-dissertation and plan the work to be done in the following semester
