@@ -53,3 +53,34 @@ Nota: Esta página contêm de forma resumida as atividades complementares a nív
 **Racional da seleção:** O motivo que me levou à participação na Feira de Emprego da Universidade de Aveiro foi a possibilidade de contactar com novas empresas na área de IT para conhecer as mesmas, os seus projetos e ofertas a nível de mercado de trabalho.
 
 **Pequeno resumo dos resultados:** De um modo geral, a participação na Feira de Emprego foi positiva. Através da visita aos stands das empresas consegui conhecer algumas empresas novas e desconhecidas ate ao momento (ex: DevOTeam, Accenture, Konk Consulting, entre outras). Para além disso, participei também no workshop "Faz-te à Vida" organizado pela Unlimited Future que permitiu-me definir de forma mais concreta objetivos a nível profissional e especificações de um emprego futuro.
+
+## 5. Deploy 2022 by Digital Ocean
+**Nome:** Deploy 2022 by Digital Ocean
+
+**Data:** 15/11 - 16/11
+
+**Local:** Online
+
+**URL:** https://deploy.digitalocean.com/
+
+**Racional da seleção:** O motivo que me levou à participação nesta conferência online foi o facto de que a mesma foi sugerida pelos meus orientadores como uma conferência com palestras úteis para o tema da dissertação.
+
+**Pequeno resumo dos resultados:** O evento foi bastante positivo. Foi o primeiro evento do género (conferência online com dezenas de oradores e milhares de participantes) em que participei e por isso tentei aproveitar ao máximo o mesmo. Apesar de algumas das palestras ocorrerem em simultâneo, as mesmas eram gravadas e disponibilizadas online pelo que foi possível assistir a várias palestras. De salientar as duas seguintes palestras, que foram as mais úteis na minha visão:  
+* **Workshop: Zero to Hero | Automating Application Deployment into Kubernetes:** Objetivo era criar um workflow de desenvolvimento em localhost
+e um workflow de produção utilizando cluster de kubernetes e um container registry da DigitalOcean para efetuar um deploy de uma aplicação simples em
+GoLang que permite visualizar imagens estáticas. O deployment do cluster e do registry foram efetuados através de Terraform (tecnologia que eu vou utilizar na minha dissertação). Para além disso foi possível obter conhecimentos extra sobre Kubernetes (tecnologia que vou usar também), e sobre ferramentas extra como a tecnologia Tilt que permite criar em localhost um ambiente que faz rebuild automático de imagens de containers enquanto
+estamos a fazer alterações de código e lança a app com as alterações em localhost, de forma automática
+* **Streamlining Kubernetes Clusters for Scale with YAML Configurations:** Foi uma palestra mais curta, mas que permitiu consolidar conceitos básicos de Kubernetes e obter informação sobre ferramentas que podem ser utilizadas no ciclo de vida de um manifesto, como as ferramentas Helm, Kubectl, Trivy, Argocd, entre outras.
+
+## 6. Cyber-security starts on your Development Environment 
+**Nome:** Cyber-security starts on your Development Environment
+
+**Data:** 19/11
+
+**Local:** Online
+
+**URL:** http://deti-cdn.clients.ua.pt/mcs/disciplina/seminario/
+
+**Racional da seleção:** O motivo que me levou à participação desta conversa foi o facto de ser relacionado com um tópico relevante, do qual tenho pouco conhecimento. Adicionalmente, a empresa Anchorage Digital era desconhecida para mim até à data, pelo que obter contacto com a mesma também foi um fator decisivo.
+
+**Pequeno resumo dos resultados:** Visto que a palestra era mais focada para alunos de cyber-segurança, alguns dos conceitos abordados não eram claros para mim. Contudo foi útil para compreender melhor alguns conceitos na área como o de ativo digital, blockchain, serviços de financing e trading, etc. Para além disso, foram discutidas práticas que permitem melhorar a segurança no processo de desenvolvimento de software, tais como, a utilização das mesmas versões de software, a utilização de remote workstations, ou seja, ambientes de desenvolvimento criados automaticamente através de Terraform e que sempre que são lançados é efetuada a atualização do software, utilização de análise estática de código e code reviews para eliminação de código defeituoso. Foi também mencionado o conceito de Reverse Uptime, ou seja, o facto de uma máquina ter um Uptime muito elevado indica que durante todo esse tempo a máquina não sofreu atualizações, o que é perigoso. Por fim, foi salientado também o risco associado ao uso de dependências externas visto que são geridas por entidades que não controlamos e não temos controlo sobre o código dos mesmos, pelo que é útil efetuar análises de risco para cada dependência.
