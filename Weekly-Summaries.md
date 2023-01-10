@@ -210,5 +210,33 @@ It is an area <span dir="">more personal to the student held for university asse
 
 **Summary:**
 
-* Started to write pré-dissertation.
+* Started to write Chapter 1. Introdução of pré-dissertation.
 * Meeting with my advisors at 21-12-2022.
+
+## Week 26/12 - 01/01
+
+**Week ID:** 14;
+
+**Start Date:** 26-12-2022
+
+**End Date:** 01-01-2023
+
+**Summary:**
+
+* Completed Chapter 1. Introdução of pré-dissertation.
+* Started to write Chapter 2. Estado da Arte.
+* Performed paralel research on specific topics related to OCCI, OASIS CAMP and OASIS TOSCA standards to complement the research done during the semester for Chapter2. Estado da Arte.
+
+## Week 02/01 - 08/01
+
+**Week ID:** 15;
+
+**Start Date:** 02-01-2023
+
+**End Date:** 08-01-2023
+
+**Summary:**
+
+* Completed Chapter 2. Estado da Arte of pré-dissertation.
+* Created all references related to the two first chapters of pré-dissertation.
+* Sent initial thesis version with the two first chapters to my advisors for feedback.
