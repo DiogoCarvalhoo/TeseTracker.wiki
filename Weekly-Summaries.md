@@ -240,3 +240,31 @@ It is an area <span dir="">more personal to the student held for university asse
 * Completed Chapter 2. Estado da Arte of pré-dissertation.
 * Created all references related to the two first chapters of pré-dissertation.
 * Sent initial thesis version with the two first chapters to my advisors for feedback.
+
+
+## Week 09/01 - 15/01
+
+**Week ID:** 16;
+
+**Start Date:** 09-01-2023
+
+**End Date:** 15-01-2023
+
+**Summary:**
+
+* Started and completed to write Chapter 3. Metodologia of pré-dissertation.
+* Sent a final draft to my advisors for feedback.
+
+
+## Week 16/01 - 22/01
+
+**Week ID:** 15;
+
+**Start Date:** 16-01-2023
+
+**End Date:** 22-01-2023
+
+**Summary:**
+
+* Delivered pré-dissertation document.
+* Prepared pré-dissertation presentation
